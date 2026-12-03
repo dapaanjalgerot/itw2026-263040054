@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coba Position</title>
+    <style>
+        body{
+            height: 2000px;
+        }
+        .pembungkus{ 
+            width: 300px;
+            height: 500px;
+            border: 10px solid black;
+            margin: 30px auto;
+            position: relative;
+
+
+        }
+        .kotak{
+            width: 150px;
+            height: 150px;
+        }
+        .kotak1 {
+            background-color:blueviolet
+        }
+        .kotak2{
+            background-color: blue;
+            
+
+        }
+        .kotak3{
+            background-color: rgb(2, 159, 250);
+        }
+        .dark-bg{
+            position: fixed;
+            background-color: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(5px);
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+        }
+        .white-box {
+            width: 300px;
+            height: 300px;
+            background-color: white;
+            position: relative;
+        }
+        .tombol-x{
+            width: 30px;
+            height: 30px;
+            background-color: red;
+            color: white;
+            text-align: center;
+            line-height: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            position: absolute;
+            top: 10px;
+            right: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="pembungkus">
+    <div class="kotak kotak1">kotak 1</div>
+    <div class="kotak kotak2">kotak2</div>
+    <div class="kotak kotak3">kotak 3</div>
+    <div class="dark-bg">
+        <div class="white-box">iklan
+            <div class="tombol-x">x</div>
+        </div>
+    </div>
+</body>
+</html>
